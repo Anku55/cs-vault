@@ -1,11 +1,5 @@
 # **Computer Networks — Unified Roadmap for Backend Engineering & University**
 
-**One syllabus. One learning sequence. Two clearly identified categories.**
-
-I agree with this approach. Maintaining two separate tracks creates unnecessary duplication because most backend networking concepts are built on the same fundamentals taught in Computer Networks.
-
-Instead, we'll follow your university syllabus in a logical learning order and add the missing backend engineering, Linux, practical and systems concepts exactly where they belong.
-
 Every topic will have one of these labels:
 
 -
