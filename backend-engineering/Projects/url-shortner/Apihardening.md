@@ -1,4 +1,4 @@
-# URL Shortener — Notes After Phase 9
+# URL Shortener — 
 
 ## Phase 10 — Health Checks and Readiness
 
